@@ -1,0 +1,3499 @@
+{
+  "meta": {
+    "version": 2,
+    "generatedBy": "build_map_outlines.py",
+    "coordinateSpace": "normalized_room_units",
+    "decomp": {
+      "iwramVerifiedCount": 552,
+      "romTables": {
+        "levelHeaderTable": "0x08639068 (sUnk_8639068)",
+        "roomHeaderTable": "0x0878F280 (sUnk_878F280)",
+        "doorTable": "0x0878F21C (sUnk_878F21C)"
+      },
+      "keySymbols": {
+        "gCurrentPassage": "0x03000002",
+        "gCurrentStageNumber": "0x03000003",
+        "gCurrentStageID": "0x03000004",
+        "gMedalCount": "0x03000008",
+        "gCurrentRoom": "0x03000024",
+        "gSwitchStates": "0x0300002E",
+        "gTimerState": "0x03000047",
+        "gBackgroundInfo": "0x03000054",
+        "gTotalScore": "0x03000BF4",
+        "gStageScore": "0x03000BF8",
+        "gCollectedNEJewelPiece": "0x03000C07",
+        "gCollectedSEJewelPiece": "0x03000C08",
+        "gCollectedSWJewelPiece": "0x03000C09",
+        "gCollectedNWJewelPiece": "0x03000C0A",
+        "gCollectedCD": "0x03000C0B",
+        "gCollectedKeyzer": "0x03000C0C",
+        "gSwitchPressed": "0x03000C0D",
+        "gWarioData": "0x03001898",
+        "gHeartMeter": "0x03001910",
+        "gHeartGauge": "0x03001914"
+      }
+    }
+  },
+  "passages": {
+    "0": {
+      "name": "Entry Passage",
+      "levels": {
+        "0": {
+          "name": "Hall of Hieroglyphs",
+          "stageId": 0,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1176,
+            "maxY": 120
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 24,
+              "w": 288,
+              "h": 72,
+              "rawW": 768,
+              "rawH": 192,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 340,
+              "y": 18,
+              "w": 252,
+              "h": 84,
+              "rawW": 672,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 644,
+              "y": 0,
+              "w": 216,
+              "h": 120,
+              "rawW": 576,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 912,
+              "y": 18,
+              "w": 264,
+              "h": 84,
+              "rawW": 704,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 288,
+                  "y1": 60,
+                  "x2": 340,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 592,
+                  "y1": 60,
+                  "x2": 644,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 860,
+                  "y1": 60,
+                  "x2": 912,
+                  "y2": 60
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "name": "Spoiled Rotten",
+          "stageId": 4,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 316,
+            "maxY": 84
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 0,
+              "w": 120,
+              "h": 84,
+              "rawW": 320,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 172,
+              "y": 0,
+              "w": 144,
+              "h": 84,
+              "rawW": 384,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 120,
+                  "y1": 42,
+                  "x2": 172,
+                  "y2": 42
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "1": {
+      "name": "Emerald Passage",
+      "levels": {
+        "0": {
+          "name": "Palm Tree Paradise",
+          "stageId": 7,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1260,
+            "maxY": 224
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 70,
+              "w": 324,
+              "h": 84,
+              "rawW": 864,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 376,
+              "y": 58,
+              "w": 264,
+              "h": 108,
+              "rawW": 704,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 728,
+              "y": 0,
+              "w": 216,
+              "h": 96,
+              "rawW": 576,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 692,
+              "y": 140,
+              "w": 288,
+              "h": 84,
+              "rawW": 768,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1032,
+              "y": 6,
+              "w": 228,
+              "h": 96,
+              "rawW": 608,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1062,
+              "y": 146,
+              "w": 168,
+              "h": 72,
+              "rawW": 448,
+              "rawH": 192,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 324,
+                  "y1": 112,
+                  "x2": 376,
+                  "y2": 112
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 640,
+                  "y1": 112,
+                  "x2": 684,
+                  "y2": 112
+                },
+                {
+                  "x1": 684,
+                  "y1": 112,
+                  "x2": 684,
+                  "y2": 48
+                },
+                {
+                  "x1": 684,
+                  "y1": 48,
+                  "x2": 728,
+                  "y2": 48
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 640,
+                  "y1": 112,
+                  "x2": 666,
+                  "y2": 112
+                },
+                {
+                  "x1": 666,
+                  "y1": 112,
+                  "x2": 666,
+                  "y2": 182
+                },
+                {
+                  "x1": 666,
+                  "y1": 182,
+                  "x2": 692,
+                  "y2": 182
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 980,
+                  "y1": 182,
+                  "x2": 1006,
+                  "y2": 182
+                },
+                {
+                  "x1": 1006,
+                  "y1": 182,
+                  "x2": 1006,
+                  "y2": 54
+                },
+                {
+                  "x1": 1006,
+                  "y1": 54,
+                  "x2": 1032,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 944,
+                  "y1": 48,
+                  "x2": 1003,
+                  "y2": 48
+                },
+                {
+                  "x1": 1003,
+                  "y1": 48,
+                  "x2": 1003,
+                  "y2": 182
+                },
+                {
+                  "x1": 1003,
+                  "y1": 182,
+                  "x2": 1062,
+                  "y2": 182
+                }
+              ]
+            }
+          ]
+        },
+        "1": {
+          "name": "Wildflower Fields",
+          "stageId": 8,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1248,
+            "maxY": 284
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 94,
+              "w": 276,
+              "h": 96,
+              "rawW": 736,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 328,
+              "y": 76,
+              "w": 312,
+              "h": 132,
+              "rawW": 832,
+              "rawH": 352,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 716,
+              "y": 0,
+              "w": 192,
+              "h": 144,
+              "rawW": 512,
+              "rawH": 384,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 692,
+              "y": 188,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 984,
+              "y": 24,
+              "w": 264,
+              "h": 108,
+              "rawW": 704,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1026,
+              "y": 176,
+              "w": 180,
+              "h": 84,
+              "rawW": 480,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 276,
+                  "y1": 142,
+                  "x2": 328,
+                  "y2": 142
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 640,
+                  "y1": 142,
+                  "x2": 678,
+                  "y2": 142
+                },
+                {
+                  "x1": 678,
+                  "y1": 142,
+                  "x2": 678,
+                  "y2": 72
+                },
+                {
+                  "x1": 678,
+                  "y1": 72,
+                  "x2": 716,
+                  "y2": 72
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 640,
+                  "y1": 142,
+                  "x2": 666,
+                  "y2": 142
+                },
+                {
+                  "x1": 666,
+                  "y1": 142,
+                  "x2": 666,
+                  "y2": 236
+                },
+                {
+                  "x1": 666,
+                  "y1": 236,
+                  "x2": 692,
+                  "y2": 236
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 908,
+                  "y1": 72,
+                  "x2": 946,
+                  "y2": 72
+                },
+                {
+                  "x1": 946,
+                  "y1": 72,
+                  "x2": 946,
+                  "y2": 78
+                },
+                {
+                  "x1": 946,
+                  "y1": 78,
+                  "x2": 984,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 932,
+                  "y1": 236,
+                  "x2": 979,
+                  "y2": 236
+                },
+                {
+                  "x1": 979,
+                  "y1": 236,
+                  "x2": 979,
+                  "y2": 218
+                },
+                {
+                  "x1": 979,
+                  "y1": 218,
+                  "x2": 1026,
+                  "y2": 218
+                }
+              ]
+            }
+          ]
+        },
+        "2": {
+          "name": "Mystic Lake",
+          "stageId": 9,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1468,
+            "maxY": 272
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 82,
+              "w": 252,
+              "h": 108,
+              "rawW": 672,
+              "rawH": 288,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 304,
+              "y": 64,
+              "w": 288,
+              "h": 144,
+              "rawW": 768,
+              "rawH": 384,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 644,
+              "y": 0,
+              "w": 216,
+              "h": 132,
+              "rawW": 576,
+              "rawH": 352,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 912,
+              "y": 82,
+              "w": 276,
+              "h": 108,
+              "rawW": 736,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1240,
+              "y": 76,
+              "w": 228,
+              "h": 120,
+              "rawW": 608,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 662,
+              "y": 176,
+              "w": 180,
+              "h": 96,
+              "rawW": 480,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 252,
+                  "y1": 136,
+                  "x2": 304,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 592,
+                  "y1": 136,
+                  "x2": 618,
+                  "y2": 136
+                },
+                {
+                  "x1": 618,
+                  "y1": 136,
+                  "x2": 618,
+                  "y2": 66
+                },
+                {
+                  "x1": 618,
+                  "y1": 66,
+                  "x2": 644,
+                  "y2": 66
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 860,
+                  "y1": 66,
+                  "x2": 886,
+                  "y2": 66
+                },
+                {
+                  "x1": 886,
+                  "y1": 66,
+                  "x2": 886,
+                  "y2": 136
+                },
+                {
+                  "x1": 886,
+                  "y1": 136,
+                  "x2": 912,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1188,
+                  "y1": 136,
+                  "x2": 1240,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 592,
+                  "y1": 136,
+                  "x2": 627,
+                  "y2": 136
+                },
+                {
+                  "x1": 627,
+                  "y1": 136,
+                  "x2": 627,
+                  "y2": 224
+                },
+                {
+                  "x1": 627,
+                  "y1": 224,
+                  "x2": 662,
+                  "y2": 224
+                }
+              ]
+            }
+          ]
+        },
+        "3": {
+          "name": "Monsoon Jungle",
+          "stageId": 10,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1540,
+            "maxY": 272
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 88,
+              "w": 312,
+              "h": 96,
+              "rawW": 832,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 364,
+              "y": 70,
+              "w": 264,
+              "h": 132,
+              "rawW": 704,
+              "rawH": 352,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 680,
+              "y": 82,
+              "w": 240,
+              "h": 108,
+              "rawW": 640,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 1008,
+              "y": 0,
+              "w": 216,
+              "h": 132,
+              "rawW": 576,
+              "rawH": 352,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 972,
+              "y": 176,
+              "w": 288,
+              "h": 96,
+              "rawW": 768,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1312,
+              "y": 82,
+              "w": 228,
+              "h": 108,
+              "rawW": 608,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 312,
+                  "y1": 136,
+                  "x2": 364,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 628,
+                  "y1": 136,
+                  "x2": 680,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 920,
+                  "y1": 136,
+                  "x2": 964,
+                  "y2": 136
+                },
+                {
+                  "x1": 964,
+                  "y1": 136,
+                  "x2": 964,
+                  "y2": 66
+                },
+                {
+                  "x1": 964,
+                  "y1": 66,
+                  "x2": 1008,
+                  "y2": 66
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 920,
+                  "y1": 136,
+                  "x2": 946,
+                  "y2": 136
+                },
+                {
+                  "x1": 946,
+                  "y1": 136,
+                  "x2": 946,
+                  "y2": 224
+                },
+                {
+                  "x1": 946,
+                  "y1": 224,
+                  "x2": 972,
+                  "y2": 224
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 1260,
+                  "y1": 224,
+                  "x2": 1286,
+                  "y2": 224
+                },
+                {
+                  "x1": 1286,
+                  "y1": 224,
+                  "x2": 1286,
+                  "y2": 136
+                },
+                {
+                  "x1": 1286,
+                  "y1": 136,
+                  "x2": 1312,
+                  "y2": 136
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "name": "Cractus",
+          "stageId": 11,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 328,
+            "maxY": 108
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 12,
+              "w": 120,
+              "h": 84,
+              "rawW": 320,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 172,
+              "y": 0,
+              "w": 156,
+              "h": 108,
+              "rawW": 416,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 120,
+                  "y1": 54,
+                  "x2": 172,
+                  "y2": 54
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "2": {
+      "name": "Ruby Passage",
+      "levels": {
+        "0": {
+          "name": "The Curious Factory",
+          "stageId": 13,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1492,
+            "maxY": 248
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 76,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 316,
+              "y": 64,
+              "w": 300,
+              "h": 120,
+              "rawW": 800,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 692,
+              "y": 0,
+              "w": 228,
+              "h": 108,
+              "rawW": 608,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 668,
+              "y": 152,
+              "w": 276,
+              "h": 96,
+              "rawW": 736,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 996,
+              "y": 64,
+              "w": 204,
+              "h": 120,
+              "rawW": 544,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1252,
+              "y": 76,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 264,
+                  "y1": 124,
+                  "x2": 316,
+                  "y2": 124
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 616,
+                  "y1": 124,
+                  "x2": 654,
+                  "y2": 124
+                },
+                {
+                  "x1": 654,
+                  "y1": 124,
+                  "x2": 654,
+                  "y2": 54
+                },
+                {
+                  "x1": 654,
+                  "y1": 54,
+                  "x2": 692,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 616,
+                  "y1": 124,
+                  "x2": 642,
+                  "y2": 124
+                },
+                {
+                  "x1": 642,
+                  "y1": 124,
+                  "x2": 642,
+                  "y2": 200
+                },
+                {
+                  "x1": 642,
+                  "y1": 200,
+                  "x2": 668,
+                  "y2": 200
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 944,
+                  "y1": 200,
+                  "x2": 970,
+                  "y2": 200
+                },
+                {
+                  "x1": 970,
+                  "y1": 200,
+                  "x2": 970,
+                  "y2": 124
+                },
+                {
+                  "x1": 970,
+                  "y1": 124,
+                  "x2": 996,
+                  "y2": 124
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 1200,
+                  "y1": 124,
+                  "x2": 1252,
+                  "y2": 124
+                }
+              ]
+            }
+          ]
+        },
+        "1": {
+          "name": "The Toxic Landfill",
+          "stageId": 14,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1528,
+            "maxY": 248
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 76,
+              "w": 276,
+              "h": 96,
+              "rawW": 736,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 328,
+              "y": 64,
+              "w": 252,
+              "h": 120,
+              "rawW": 672,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 632,
+              "y": 70,
+              "w": 300,
+              "h": 108,
+              "rawW": 800,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 1008,
+              "y": 0,
+              "w": 216,
+              "h": 96,
+              "rawW": 576,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 984,
+              "y": 140,
+              "w": 264,
+              "h": 108,
+              "rawW": 704,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1300,
+              "y": 76,
+              "w": 228,
+              "h": 96,
+              "rawW": 608,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 276,
+                  "y1": 124,
+                  "x2": 328,
+                  "y2": 124
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 580,
+                  "y1": 124,
+                  "x2": 632,
+                  "y2": 124
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 932,
+                  "y1": 124,
+                  "x2": 970,
+                  "y2": 124
+                },
+                {
+                  "x1": 970,
+                  "y1": 124,
+                  "x2": 970,
+                  "y2": 48
+                },
+                {
+                  "x1": 970,
+                  "y1": 48,
+                  "x2": 1008,
+                  "y2": 48
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 932,
+                  "y1": 124,
+                  "x2": 958,
+                  "y2": 124
+                },
+                {
+                  "x1": 958,
+                  "y1": 124,
+                  "x2": 958,
+                  "y2": 194
+                },
+                {
+                  "x1": 958,
+                  "y1": 194,
+                  "x2": 984,
+                  "y2": 194
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1248,
+                  "y1": 194,
+                  "x2": 1274,
+                  "y2": 194
+                },
+                {
+                  "x1": 1274,
+                  "y1": 194,
+                  "x2": 1274,
+                  "y2": 124
+                },
+                {
+                  "x1": 1274,
+                  "y1": 124,
+                  "x2": 1300,
+                  "y2": 124
+                }
+              ]
+            }
+          ]
+        },
+        "2": {
+          "name": "40 Below Fridge",
+          "stageId": 15,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1444,
+            "maxY": 272
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 88,
+              "w": 252,
+              "h": 96,
+              "rawW": 672,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 304,
+              "y": 82,
+              "w": 288,
+              "h": 108,
+              "rawW": 768,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 644,
+              "y": 0,
+              "w": 204,
+              "h": 144,
+              "rawW": 544,
+              "rawH": 384,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 900,
+              "y": 88,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1216,
+              "y": 82,
+              "w": 228,
+              "h": 108,
+              "rawW": 608,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 662,
+              "y": 188,
+              "w": 168,
+              "h": 84,
+              "rawW": 448,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 252,
+                  "y1": 136,
+                  "x2": 304,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 592,
+                  "y1": 136,
+                  "x2": 618,
+                  "y2": 136
+                },
+                {
+                  "x1": 618,
+                  "y1": 136,
+                  "x2": 618,
+                  "y2": 72
+                },
+                {
+                  "x1": 618,
+                  "y1": 72,
+                  "x2": 644,
+                  "y2": 72
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 848,
+                  "y1": 72,
+                  "x2": 874,
+                  "y2": 72
+                },
+                {
+                  "x1": 874,
+                  "y1": 72,
+                  "x2": 874,
+                  "y2": 136
+                },
+                {
+                  "x1": 874,
+                  "y1": 136,
+                  "x2": 900,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1164,
+                  "y1": 136,
+                  "x2": 1216,
+                  "y2": 136
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 592,
+                  "y1": 136,
+                  "x2": 627,
+                  "y2": 136
+                },
+                {
+                  "x1": 627,
+                  "y1": 136,
+                  "x2": 627,
+                  "y2": 230
+                },
+                {
+                  "x1": 627,
+                  "y1": 230,
+                  "x2": 662,
+                  "y2": 230
+                }
+              ]
+            }
+          ]
+        },
+        "3": {
+          "name": "Pinball Zone",
+          "stageId": 16,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1592,
+            "maxY": 156
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 36,
+              "w": 264,
+              "h": 84,
+              "rawW": 704,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 316,
+              "y": 0,
+              "w": 204,
+              "h": 156,
+              "rawW": 544,
+              "rawH": 416,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 572,
+              "y": 0,
+              "w": 204,
+              "h": 156,
+              "rawW": 544,
+              "rawH": 416,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 828,
+              "y": 0,
+              "w": 204,
+              "h": 156,
+              "rawW": 544,
+              "rawH": 416,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1084,
+              "y": 0,
+              "w": 204,
+              "h": 156,
+              "rawW": 544,
+              "rawH": 416,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1340,
+              "y": 36,
+              "w": 252,
+              "h": 84,
+              "rawW": 672,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 264,
+                  "y1": 78,
+                  "x2": 316,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 520,
+                  "y1": 78,
+                  "x2": 572,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 776,
+                  "y1": 78,
+                  "x2": 828,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1032,
+                  "y1": 78,
+                  "x2": 1084,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 1288,
+                  "y1": 78,
+                  "x2": 1340,
+                  "y2": 78
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "name": "Cuckoo Condor",
+          "stageId": 17,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 328,
+            "maxY": 108
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 12,
+              "w": 120,
+              "h": 84,
+              "rawW": 320,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 172,
+              "y": 0,
+              "w": 156,
+              "h": 108,
+              "rawW": 416,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 120,
+                  "y1": 54,
+                  "x2": 172,
+                  "y2": 54
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "3": {
+      "name": "Topaz Passage",
+      "levels": {
+        "0": {
+          "name": "Toy Block Tower",
+          "stageId": 19,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1664,
+            "maxY": 156
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 30,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 292,
+              "y": 0,
+              "w": 216,
+              "h": 156,
+              "rawW": 576,
+              "rawH": 416,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 560,
+              "y": 24,
+              "w": 264,
+              "h": 108,
+              "rawW": 704,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 876,
+              "y": 6,
+              "w": 216,
+              "h": 144,
+              "rawW": 576,
+              "rawH": 384,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1144,
+              "y": 30,
+              "w": 252,
+              "h": 96,
+              "rawW": 672,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1448,
+              "y": 24,
+              "w": 216,
+              "h": 108,
+              "rawW": 576,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 240,
+                  "y1": 78,
+                  "x2": 292,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 508,
+                  "y1": 78,
+                  "x2": 560,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 824,
+                  "y1": 78,
+                  "x2": 876,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1092,
+                  "y1": 78,
+                  "x2": 1144,
+                  "y2": 78
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1396,
+                  "y1": 78,
+                  "x2": 1448,
+                  "y2": 78
+                }
+              ]
+            }
+          ]
+        },
+        "1": {
+          "name": "The Big Board",
+          "stageId": 20,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1904,
+            "maxY": 108
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 12,
+              "w": 288,
+              "h": 84,
+              "rawW": 768,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 340,
+              "y": 6,
+              "w": 312,
+              "h": 96,
+              "rawW": 832,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 704,
+              "y": 6,
+              "w": 276,
+              "h": 96,
+              "rawW": 736,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 1032,
+              "y": 0,
+              "w": 264,
+              "h": 108,
+              "rawW": 704,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1348,
+              "y": 12,
+              "w": 240,
+              "h": 84,
+              "rawW": 640,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1640,
+              "y": 12,
+              "w": 264,
+              "h": 84,
+              "rawW": 704,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 288,
+                  "y1": 54,
+                  "x2": 340,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 652,
+                  "y1": 54,
+                  "x2": 704,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 980,
+                  "y1": 54,
+                  "x2": 1032,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1296,
+                  "y1": 54,
+                  "x2": 1348,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1588,
+                  "y1": 54,
+                  "x2": 1640,
+                  "y2": 54
+                }
+              ]
+            }
+          ]
+        },
+        "2": {
+          "name": "Doodle Woods",
+          "stageId": 21,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1492,
+            "maxY": 248
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 76,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 316,
+              "y": 64,
+              "w": 288,
+              "h": 120,
+              "rawW": 768,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 680,
+              "y": 0,
+              "w": 228,
+              "h": 108,
+              "rawW": 608,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 656,
+              "y": 152,
+              "w": 276,
+              "h": 96,
+              "rawW": 736,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 984,
+              "y": 64,
+              "w": 216,
+              "h": 120,
+              "rawW": 576,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1252,
+              "y": 76,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 264,
+                  "y1": 124,
+                  "x2": 316,
+                  "y2": 124
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 604,
+                  "y1": 124,
+                  "x2": 642,
+                  "y2": 124
+                },
+                {
+                  "x1": 642,
+                  "y1": 124,
+                  "x2": 642,
+                  "y2": 54
+                },
+                {
+                  "x1": 642,
+                  "y1": 54,
+                  "x2": 680,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 604,
+                  "y1": 124,
+                  "x2": 630,
+                  "y2": 124
+                },
+                {
+                  "x1": 630,
+                  "y1": 124,
+                  "x2": 630,
+                  "y2": 200
+                },
+                {
+                  "x1": 630,
+                  "y1": 200,
+                  "x2": 656,
+                  "y2": 200
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 932,
+                  "y1": 200,
+                  "x2": 958,
+                  "y2": 200
+                },
+                {
+                  "x1": 958,
+                  "y1": 200,
+                  "x2": 958,
+                  "y2": 124
+                },
+                {
+                  "x1": 958,
+                  "y1": 124,
+                  "x2": 984,
+                  "y2": 124
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1200,
+                  "y1": 124,
+                  "x2": 1252,
+                  "y2": 124
+                }
+              ]
+            }
+          ]
+        },
+        "3": {
+          "name": "Domino Row",
+          "stageId": 22,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1600,
+            "maxY": 236
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 76,
+              "w": 276,
+              "h": 84,
+              "rawW": 736,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 328,
+              "y": 70,
+              "w": 312,
+              "h": 96,
+              "rawW": 832,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 692,
+              "y": 64,
+              "w": 288,
+              "h": 108,
+              "rawW": 768,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 1056,
+              "y": 0,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1032,
+              "y": 140,
+              "w": 288,
+              "h": 96,
+              "rawW": 768,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1372,
+              "y": 76,
+              "w": 228,
+              "h": 84,
+              "rawW": 608,
+              "rawH": 224,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 276,
+                  "y1": 118,
+                  "x2": 328,
+                  "y2": 118
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 640,
+                  "y1": 118,
+                  "x2": 692,
+                  "y2": 118
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 980,
+                  "y1": 118,
+                  "x2": 1018,
+                  "y2": 118
+                },
+                {
+                  "x1": 1018,
+                  "y1": 118,
+                  "x2": 1018,
+                  "y2": 48
+                },
+                {
+                  "x1": 1018,
+                  "y1": 48,
+                  "x2": 1056,
+                  "y2": 48
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 980,
+                  "y1": 118,
+                  "x2": 1006,
+                  "y2": 118
+                },
+                {
+                  "x1": 1006,
+                  "y1": 118,
+                  "x2": 1006,
+                  "y2": 188
+                },
+                {
+                  "x1": 1006,
+                  "y1": 188,
+                  "x2": 1032,
+                  "y2": 188
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1320,
+                  "y1": 188,
+                  "x2": 1346,
+                  "y2": 188
+                },
+                {
+                  "x1": 1346,
+                  "y1": 188,
+                  "x2": 1346,
+                  "y2": 118
+                },
+                {
+                  "x1": 1346,
+                  "y1": 118,
+                  "x2": 1372,
+                  "y2": 118
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "name": "Aerodent",
+          "stageId": 23,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 328,
+            "maxY": 108
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 12,
+              "w": 120,
+              "h": 84,
+              "rawW": 320,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 172,
+              "y": 0,
+              "w": 156,
+              "h": 108,
+              "rawW": 416,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 120,
+                  "y1": 54,
+                  "x2": 172,
+                  "y2": 54
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "4": {
+      "name": "Sapphire Passage",
+      "levels": {
+        "0": {
+          "name": "Crescent Moon Village",
+          "stageId": 25,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1528,
+            "maxY": 260
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 82,
+              "w": 300,
+              "h": 96,
+              "rawW": 800,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 352,
+              "y": 70,
+              "w": 264,
+              "h": 120,
+              "rawW": 704,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 698,
+              "y": 0,
+              "w": 216,
+              "h": 108,
+              "rawW": 576,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 668,
+              "y": 152,
+              "w": 276,
+              "h": 108,
+              "rawW": 736,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 996,
+              "y": 82,
+              "w": 228,
+              "h": 96,
+              "rawW": 608,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1276,
+              "y": 82,
+              "w": 252,
+              "h": 96,
+              "rawW": 672,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 300,
+                  "y1": 130,
+                  "x2": 352,
+                  "y2": 130
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 616,
+                  "y1": 130,
+                  "x2": 657,
+                  "y2": 130
+                },
+                {
+                  "x1": 657,
+                  "y1": 130,
+                  "x2": 657,
+                  "y2": 54
+                },
+                {
+                  "x1": 657,
+                  "y1": 54,
+                  "x2": 698,
+                  "y2": 54
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 616,
+                  "y1": 130,
+                  "x2": 642,
+                  "y2": 130
+                },
+                {
+                  "x1": 642,
+                  "y1": 130,
+                  "x2": 642,
+                  "y2": 206
+                },
+                {
+                  "x1": 642,
+                  "y1": 206,
+                  "x2": 668,
+                  "y2": 206
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 944,
+                  "y1": 206,
+                  "x2": 970,
+                  "y2": 206
+                },
+                {
+                  "x1": 970,
+                  "y1": 206,
+                  "x2": 970,
+                  "y2": 130
+                },
+                {
+                  "x1": 970,
+                  "y1": 130,
+                  "x2": 996,
+                  "y2": 130
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1224,
+                  "y1": 130,
+                  "x2": 1276,
+                  "y2": 130
+                }
+              ]
+            }
+          ]
+        },
+        "1": {
+          "name": "Arabian Night",
+          "stageId": 26,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1528,
+            "maxY": 260
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 82,
+              "w": 276,
+              "h": 96,
+              "rawW": 736,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 328,
+              "y": 70,
+              "w": 252,
+              "h": 120,
+              "rawW": 672,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 632,
+              "y": 76,
+              "w": 288,
+              "h": 108,
+              "rawW": 768,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 996,
+              "y": 0,
+              "w": 216,
+              "h": 120,
+              "rawW": 576,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 972,
+              "y": 164,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1288,
+              "y": 82,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 276,
+                  "y1": 130,
+                  "x2": 328,
+                  "y2": 130
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 580,
+                  "y1": 130,
+                  "x2": 632,
+                  "y2": 130
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 920,
+                  "y1": 130,
+                  "x2": 958,
+                  "y2": 130
+                },
+                {
+                  "x1": 958,
+                  "y1": 130,
+                  "x2": 958,
+                  "y2": 60
+                },
+                {
+                  "x1": 958,
+                  "y1": 60,
+                  "x2": 996,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 920,
+                  "y1": 130,
+                  "x2": 946,
+                  "y2": 130
+                },
+                {
+                  "x1": 946,
+                  "y1": 130,
+                  "x2": 946,
+                  "y2": 212
+                },
+                {
+                  "x1": 946,
+                  "y1": 212,
+                  "x2": 972,
+                  "y2": 212
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 1236,
+                  "y1": 212,
+                  "x2": 1262,
+                  "y2": 212
+                },
+                {
+                  "x1": 1262,
+                  "y1": 212,
+                  "x2": 1262,
+                  "y2": 130
+                },
+                {
+                  "x1": 1262,
+                  "y1": 130,
+                  "x2": 1288,
+                  "y2": 130
+                }
+              ]
+            }
+          ]
+        },
+        "2": {
+          "name": "Fiery Cavern",
+          "stageId": 27,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1796,
+            "maxY": 132
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 18,
+              "w": 288,
+              "h": 96,
+              "rawW": 768,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 340,
+              "y": 0,
+              "w": 264,
+              "h": 132,
+              "rawW": 704,
+              "rawH": 352,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 656,
+              "y": 12,
+              "w": 240,
+              "h": 108,
+              "rawW": 640,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 948,
+              "y": 6,
+              "w": 276,
+              "h": 120,
+              "rawW": 736,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1276,
+              "y": 12,
+              "w": 216,
+              "h": 108,
+              "rawW": 576,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1544,
+              "y": 18,
+              "w": 252,
+              "h": 96,
+              "rawW": 672,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 288,
+                  "y1": 66,
+                  "x2": 340,
+                  "y2": 66
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 604,
+                  "y1": 66,
+                  "x2": 656,
+                  "y2": 66
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 896,
+                  "y1": 66,
+                  "x2": 948,
+                  "y2": 66
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1224,
+                  "y1": 66,
+                  "x2": 1276,
+                  "y2": 66
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1492,
+                  "y1": 66,
+                  "x2": 1544,
+                  "y2": 66
+                }
+              ]
+            }
+          ]
+        },
+        "3": {
+          "name": "Hotel Horror",
+          "stageId": 28,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1492,
+            "maxY": 260
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 82,
+              "w": 240,
+              "h": 96,
+              "rawW": 640,
+              "rawH": 256,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 292,
+              "y": 82,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 608,
+              "y": 0,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 924,
+              "y": 82,
+              "w": 264,
+              "h": 96,
+              "rawW": 704,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 632,
+              "y": 140,
+              "w": 216,
+              "h": 120,
+              "rawW": 576,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1240,
+              "y": 82,
+              "w": 252,
+              "h": 96,
+              "rawW": 672,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": true
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 240,
+                  "y1": 130,
+                  "x2": 292,
+                  "y2": 130
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 556,
+                  "y1": 130,
+                  "x2": 582,
+                  "y2": 130
+                },
+                {
+                  "x1": 582,
+                  "y1": 130,
+                  "x2": 582,
+                  "y2": 48
+                },
+                {
+                  "x1": 582,
+                  "y1": 48,
+                  "x2": 608,
+                  "y2": 48
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 872,
+                  "y1": 48,
+                  "x2": 898,
+                  "y2": 48
+                },
+                {
+                  "x1": 898,
+                  "y1": 48,
+                  "x2": 898,
+                  "y2": 130
+                },
+                {
+                  "x1": 898,
+                  "y1": 130,
+                  "x2": 924,
+                  "y2": 130
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 4,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 556,
+                  "y1": 130,
+                  "x2": 594,
+                  "y2": 130
+                },
+                {
+                  "x1": 594,
+                  "y1": 130,
+                  "x2": 594,
+                  "y2": 200
+                },
+                {
+                  "x1": 594,
+                  "y1": 200,
+                  "x2": 632,
+                  "y2": 200
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1188,
+                  "y1": 130,
+                  "x2": 1240,
+                  "y2": 130
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "name": "Catbat",
+          "stageId": 29,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 328,
+            "maxY": 108
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 12,
+              "w": 120,
+              "h": 84,
+              "rawW": 320,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 172,
+              "y": 0,
+              "w": 156,
+              "h": 108,
+              "rawW": 416,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 120,
+                  "y1": 54,
+                  "x2": 172,
+                  "y2": 54
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "5": {
+      "name": "Golden Pyramid",
+      "levels": {
+        "0": {
+          "name": "Golden Passage",
+          "stageId": 31,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 1928,
+            "maxY": 120
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 18,
+              "w": 288,
+              "h": 84,
+              "rawW": 768,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": true
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 340,
+              "y": 12,
+              "w": 300,
+              "h": 96,
+              "rawW": 800,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 2,
+              "label": "2",
+              "x": 692,
+              "y": 0,
+              "w": 264,
+              "h": 120,
+              "rawW": 704,
+              "rawH": 320,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 3,
+              "label": "3",
+              "x": 1008,
+              "y": 6,
+              "w": 276,
+              "h": 108,
+              "rawW": 736,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 4,
+              "label": "4",
+              "x": 1336,
+              "y": 12,
+              "w": 288,
+              "h": 96,
+              "rawW": 768,
+              "rawH": 256,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 5,
+              "label": "5",
+              "x": 1676,
+              "y": 6,
+              "w": 252,
+              "h": 108,
+              "rawW": 672,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 288,
+                  "y1": 60,
+                  "x2": 340,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 1,
+              "toRoom": 2,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 640,
+                  "y1": 60,
+                  "x2": 692,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 2,
+              "toRoom": 3,
+              "kind": "pipe",
+              "segments": [
+                {
+                  "x1": 956,
+                  "y1": 60,
+                  "x2": 1008,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 3,
+              "toRoom": 4,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1284,
+                  "y1": 60,
+                  "x2": 1336,
+                  "y2": 60
+                }
+              ]
+            },
+            {
+              "fromRoom": 4,
+              "toRoom": 5,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 1624,
+                  "y1": 60,
+                  "x2": 1676,
+                  "y2": 60
+                }
+              ]
+            }
+          ]
+        },
+        "4": {
+          "name": "Golden Diva",
+          "stageId": 35,
+          "bounds": {
+            "minX": 0,
+            "minY": 0,
+            "maxX": 352,
+            "maxY": 108
+          },
+          "rooms": [
+            {
+              "id": 0,
+              "label": "0",
+              "x": 0,
+              "y": 12,
+              "w": 120,
+              "h": 84,
+              "rawW": 320,
+              "rawH": 224,
+              "hasVortex": true,
+              "hasFrogSwitch": false
+            },
+            {
+              "id": 1,
+              "label": "1",
+              "x": 172,
+              "y": 0,
+              "w": 180,
+              "h": 108,
+              "rawW": 480,
+              "rawH": 288,
+              "hasVortex": false,
+              "hasFrogSwitch": false
+            }
+          ],
+          "connections": [
+            {
+              "fromRoom": 0,
+              "toRoom": 1,
+              "kind": "door",
+              "segments": [
+                {
+                  "x1": 120,
+                  "y1": 54,
+                  "x2": 172,
+                  "y2": 54
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

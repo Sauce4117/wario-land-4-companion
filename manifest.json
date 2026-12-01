@@ -1,0 +1,16 @@
+{
+  "id": "wario-land-4-companion",
+  "name": "Wario Land 4 Companion",
+  "version": "1.0.0",
+  "author": "Sauce4117",
+  "formatVersion": 2,
+  "match": {
+    "gameCode": ["AWAE", "AWAP", "AWAJ", "AW4E", "AW4P", "AW4J"],
+    "crc32": []
+  },
+  "tickHz": 10,
+  "layout": "layout.json",
+  "styles": ["style.css"],
+  "script": "main.lua",
+  "values": {}
+}
